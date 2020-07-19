@@ -1,13 +1,18 @@
-# Meeting 01 
-
+## Meeting N01 
 When: Saturday 11 Jul 13:00 MEX (19:00 UK)  
-Where: Meeting room: https://hangouts.google.com/call/gtyZoZ5aCVToImEfEiJMACEI    
-Aim: We will cover principles on how to use Otto hardware/software for the preparation of the workshops! Please have a look into the following references before our meeting.
+Where: Google hangout [:tv:](https://hangouts.google.com/call/gtyZoZ5aCVToImEfEiJMACEI)    
+Aim: We will cover principles on how to use Otto hardware/software for the preparation of the workshops. See [1-4] for more.
+
+## Meeting N02
+When: Sunday 19 Jul 12:00 to 12:30 MEX (18:00 to 18:30 UK)  
+Where: hangout [:tv:](https://hangouts.google.com/call/gtyZoZ5aCVToImEfEiJMACEI)  
+Aim: We will cover principles on coding using the blocks for logic, maths, structure. See [3 and 4] for more.
+
+
 
 ## References
-* https://github.com/air4children/robots/blob/otto-humanoid/otto/humanoid/07-assembly-instructions/OttoDIYH_Manual_V4.pdf 
-* https://github.com/air4children/robots/tree/otto-humanoid/otto/humanoid/07-assembly-instructions/first-time-constructions 
-* https://github.com/air4children/robots/tree/otto-humanoid/otto/humanoid/08-examples 
-* Blocky: [Repository](https://github.com/OttoDIY/blockly) [Video](https://www.youtube.com/watch?v=chcWxh4Co_c)
-
+* [1] [OttoDIYH_Manual_V4.pdf)](https://github.com/air4children/robots/blob/otto-humanoid/otto/humanoid/07-assembly-instructions/OttoDIYH_Manual_V4.pdf)
+* [2] [first-time-asemmbly](https://github.com/air4children/robots/tree/otto-humanoid/otto/humanoid/07-assembly-instructions/first-time-constructions) 
+* [3] [otto/humanoid/08-examples](https://github.com/air4children/robots/tree/otto-humanoid/otto/humanoid/08-examples) 
+* [4] Blocky: [Repository](https://github.com/OttoDIY/blockly), [Blockly web tool](https://ottodiy.github.io/blockly/www/), and [Video](https://www.youtube.com/watch?v=chcWxh4Co_c).
 
