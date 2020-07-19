@@ -5,7 +5,7 @@ Aim: We will cover principles on how to use Otto hardware/software for the prepa
 
 ## Meeting N02
 When: Sunday 19 Jul 12:00 to 12:30 MEX (18:00 to 18:30 UK)  
-Where: hangout [:tv:](https://hangouts.google.com/call/gtyZoZ5aCVToImEfEiJMACEI)  
+Where: Google hangout [:tv:](https://hangouts.google.com/call/gtyZoZ5aCVToImEfEiJMACEI)  
 Aim: We will cover principles on coding using the blocks for logic, maths, structure. See [3 and 4] for more.
 
 
