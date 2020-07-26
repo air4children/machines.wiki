@@ -18,7 +18,7 @@ Aim:
   * Refine principles of coding with the use of blocks for logic, maths, structure, etc. See [4] and [5] for more.  
   * Organise the presentation for the pilot workshop   
 
-Participants: @dbadillo12; @josebadillo12; @BrianMunive; @mxochicale
+Participants: @dbadillo12; @josebadillo12; @mxochicale
 
 
 ## References
